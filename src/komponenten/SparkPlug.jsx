@@ -1,5 +1,5 @@
-export default function SparkPlug({ energiestatus }) {
-  const an = energiestatus === 'on';
+export default function SparkPlug({ motor_an }) {
+  const an = motor_an;
   return (
     <div className="teil zuendkerze">
       <div className={an ? 'licht licht_an' : 'licht'}>{an ? 'Licht an' : 'Licht aus'}</div>

@@ -5,7 +5,7 @@ export default function Destillieren({ input, output, setInput, setOutput }) {
     <div className="labor">
       <div className="labor_seite">
         <label>Eingabe</label>
-        <select defaultValue="" onChange={(e) => setInput(chemikalien)}>
+        <select defaultValue="" onChange={(e) => setInput(e.target.value)}>
           <option value="" disabled>Bitte wählen</option>
           {chemikalien.map((stoff) => (
             <option key={stoff} value={stoff}>{stoff}</option>

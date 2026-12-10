@@ -6,6 +6,7 @@ export default function Lnv() {
         <li className="idx">Airbnb</li>
         <li className="idx">Netflix</li>
         <li className="idx">Lyft</li>
+        <li className="idx">SpaceX</li>
         <li className="idx">Spotify</li>
         <li className="idx">Tesla</li>
         <li className="idx">Zoom</li>
